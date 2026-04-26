@@ -1,0 +1,4 @@
+model_params:
+  max_depth: 10
+  random_state: 42
+  n_estimators: 100
